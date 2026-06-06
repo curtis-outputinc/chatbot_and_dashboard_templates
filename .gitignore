@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local secrets and notes
+.env
+.env.local
+.env.*.local
+*.local
+
+# Working artifacts you might paste in while iterating on the templates
+*.tmp
+*.draft.md
+*.bak
